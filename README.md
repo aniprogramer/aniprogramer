@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://engineering-archive-x869.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0f17?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://aniket-de-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0f17?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/aniket-de-2a6166293/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:aniketde66@gmail.com"><img src="https://img.shields.io/badge/Email-3b82f6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/aniketde66/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -15,18 +15,19 @@ I build software where product interfaces, backend systems and AI capabilities h
 
 - 🎓 B.E. Computer Science and Engineering (AI & ML), Sahyadri College of Engineering and Management, Mangalore
 - 💼 Software Engineering Intern at Datavex AI (Mar – Nov 2026)
+- 🚀 Incoming Analyst at Deloitte India
 - 🌱 Currently sharpening **DSA in Java** and **AI / ML with Python**
 
 ## Featured work
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**DGA Sentry**](https://engineering-archive-x869.vercel.app/projects/dga-sentry) | Explainable ML console that flags algorithmically generated domains | Python · FastAPI · XGBoost · React |
-| [**Sentinel Agents**](https://engineering-archive-x869.vercel.app/projects/sentinel-agents) | Multi-agent vulnerability analysis with sandboxed validation | FastAPI · Next.js · Tree-sitter · Docker |
-| [**Sangam Connect**](https://engineering-archive-x869.vercel.app/projects/antarsetu) | Video meetings with screen sharing and in-call chat | React · WebRTC · Socket.IO · MongoDB |
-| [**Wanderlust**](https://engineering-archive-x869.vercel.app/projects/wanderlust) | Travel stay listings with auth, reviews and image uploads | Node.js · Express · MongoDB · EJS |
+| [**DGA Sentry**](https://aniket-de-portfolio.vercel.app/projects/dga-sentry) | Explainable ML console that flags algorithmically generated domains | Python · FastAPI · XGBoost · React |
+| [**Sentinel Agents**](https://aniket-de-portfolio.vercel.app/projects/sentinel-agents) | Multi-agent vulnerability analysis with sandboxed validation | FastAPI · Next.js · Tree-sitter · Docker |
+| [**Sangam Connect**](https://aniket-de-portfolio.vercel.app/projects/antarsetu) | Video meetings with screen sharing and in-call chat | React · WebRTC · Socket.IO · MongoDB |
+| [**Wanderlust**](https://aniket-de-portfolio.vercel.app/projects/wanderlust) | Travel stay listings with auth, reviews and image uploads | Node.js · Express · MongoDB · EJS |
 
-<p align="right"><a href="https://engineering-archive-x869.vercel.app/projects">View all projects →</a></p>
+<p align="right"><a href="https://aniket-de-portfolio.vercel.app/projects">View all projects →</a></p>
 
 ## Tech stack
 
