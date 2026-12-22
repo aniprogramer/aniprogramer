@@ -1,76 +1,59 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aniprogramer/aniprogramer/main/banner.png" alt="Aniket De Banner" />
+  <img src="./banner.svg" width="100%" alt="Aniket De, Software Engineer and Full-Stack Developer" />
 </p>
-
-<h1 align="center">Hi 👋, I'm Aniket De</h1>
-<h3 align="center">A passionate software developer, actively exploring DSA and delving into the learning phase of Web Development.</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&center=true&width=500&lines=BTech+CSE+Student;Frontend+Dev+%7C+React+%2B+Tailwind;I+strive+to+be+a+top+100+coder+globally;" alt="Typing SVG" />
+  <a href="https://engineering-archive-x869.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b0f17?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aniket-de-2a6166293/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:aniketde66@gmail.com"><img src="https://img.shields.io/badge/Email-3b82f6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/aniketde66/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-&nbsp;
+## About
 
-## 🌱 I’m currently learning:
+I build software where product interfaces, backend systems and AI capabilities have to work as one system.
 
-- 🔁 DSA in Java (Daily problems + contests)
-- 🌐 Full Stack Web Development (MERN) (Accomplished :))
-- 🧠 AI & ML with Python, YOLO, TensorFlow
+- 🎓 B.E. Computer Science and Engineering (AI & ML), Sahyadri College of Engineering and Management, Mangalore
+- 💼 Software Engineering Intern at Datavex AI (Mar – Nov 2026)
+- 🌱 Currently sharpening **DSA in Java** and **AI / ML with Python**
 
-## 💼 I’m working on:
+## Featured work
 
-- Antar Setu (My version video calling platform)
+| Project | What it does | Built with |
+|---|---|---|
+| [**DGA Sentry**](https://engineering-archive-x869.vercel.app/projects/dga-sentry) | Explainable ML console that flags algorithmically generated domains | Python · FastAPI · XGBoost · React |
+| [**Sentinel Agents**](https://engineering-archive-x869.vercel.app/projects/sentinel-agents) | Multi-agent vulnerability analysis with sandboxed validation | FastAPI · Next.js · Tree-sitter · Docker |
+| [**Sangam Connect**](https://engineering-archive-x869.vercel.app/projects/antarsetu) | Video meetings with screen sharing and in-call chat | React · WebRTC · Socket.IO · MongoDB |
+| [**Wanderlust**](https://engineering-archive-x869.vercel.app/projects/wanderlust) | Travel stay listings with auth, reviews and image uploads | Node.js · Express · MongoDB · EJS |
 
-## 🎯 My goal this year:
+<p align="right"><a href="https://engineering-archive-x869.vercel.app/projects">View all projects →</a></p>
 
-- 🧠 Crack major tech placements
-- 🏆 Start ranking in DSA contests
+## Tech stack
 
-&nbsp;
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,python,ts,js,c,cpp" alt="Java, Python, TypeScript, JavaScript, C, C++" />
 
-## 🛠️ Tech Stack
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" alt="React, Next.js, Tailwind CSS, HTML, CSS" />
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,html,css,js,nodejs,java,c,cpp,python,mysql,mongodb" />
-  </a>
-</p>
+**Backend and data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql,mongodb,prisma" alt="Node.js, Express, FastAPI, PostgreSQL, MySQL, MongoDB, Prisma" />
 
-&nbsp;
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux" alt="Git, GitHub, Docker, Linux" />
 
-## 📈 GitHub Stats
+## Highlights
+
+- 🏆 Top 3 finishes in 4 hackathons
+- 🇮🇳 Selected by my institute for Smart India Hackathon 2025
+- 🤝 Participated in the GDG on Campus Solution Challenge
+
+## GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=aniprogramer&theme=tokyonight&hide_border=true" width="50%" />
+  <img src="https://streak-stats.demolab.com/?user=aniprogramer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-&nbsp;
-
-## 🌍 Find Me Around the Web
-
-- 🌐 **Portfolio**: https://engineering-archive-x869.vercel.app/
-- 💌 **Email**: [aniketde66@gmail.com](mailto:aniketde66@gmail.com)  
-
-### &nbsp; Connect with me  
-
-<p align="left">
-  &nbsp;
-  <a href="https://www.linkedin.com/in/aniket-de-2a6166293/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/aniketde66/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
-  </a>
-</p>
-
-&nbsp;
 
 ---
 
-<h2 align="center">🧠 <b>Fun fact</b>: I wanted to be a pilot since age 13 ✈️, now I fly through code instead 🤓</h2>
-
----
-
-
-
+<p align="center">✈️ <i>At 13 I wanted to be a pilot. Now I fly through code instead.</i></p>
